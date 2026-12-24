@@ -11,7 +11,7 @@ header:
 
 categories:
   - Hr
-  - Articles
+  - article
   - interview
   
 tags:  

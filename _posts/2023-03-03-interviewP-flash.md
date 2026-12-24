@@ -16,7 +16,7 @@ categories:
   - Internal Penetration Testing (AD)
   - Wireless Network Assessment
   - HR
-  - Articles
+  - article
 tags:  
   - wordpress
   - Oraclein

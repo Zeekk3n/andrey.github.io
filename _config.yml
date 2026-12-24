@@ -8,9 +8,9 @@ title                    : "Andrey | Cybersecurity, CTF's/Pentesting and Sysadmi
 title_separator          : "|"
 name                     : "Andrey | Posts about Pentesting Methods, CTF's and Sysadmin"
 description              : "Posts about Pentesting Methods, CTF's and Sysadmin"
-url                      : "https://zeekk3n.github.io/andrey.github.io/" # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
-baseurl                  :  # the subpath of your site, e.g. "/blog"
-repository               : "shockz-offsec/shockz-offsec.github.io" # GitHub username/repo-name e.g. "mmistakes/minimal-mistakes"
+url                      : "https://zeekk3n.github.io" # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
+baseurl                  : "/andrey.github.io" # the subpath of your site, e.g. "/blog"
+repository               : "Zeekk3n/andrey.github.io" # GitHub username/repo-name e.g. "mmistakes/minimal-mistakes"
 logo                     : 
 teaser                   : "/assets/images/avatar_black.jpg" # path of fallback teaser image, e.g. "/assets/images/500x300.png"
 breadcrumbs              : true # true, false (default)
@@ -205,7 +205,6 @@ plugins:
   - jekyll-feed
   - jekyll-include-cache
   - jekyll-seo-tag
-  - jekyll-minifier
 
 # mimic GitHub Pages with --safe
 whitelist:
